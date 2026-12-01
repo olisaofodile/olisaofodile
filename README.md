@@ -48,3 +48,8 @@ I'm currently developing my skills in web development and programming, with a lo
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+
+
+## 🤝 Connect With Me
+
+- 💼 LinkedIn: [Connect with me on LinkedIn](https://www.linkedin.com/in/olisaemeka-ofodile-812b75407/)
