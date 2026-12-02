@@ -50,6 +50,11 @@ I'm currently developing my skills in web development and programming, with a lo
 ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
 
+## 📊 GitHub Statistics
+
+![Olisa's GitHub Stats](https://github-readme-stats.vercel.app/api?username=olisaofodile&show_icons=true&theme=tokyonight)
+
+
 ## 🤝 Connect With Me
 
 - 💼 LinkedIn: [Connect with me on LinkedIn](https://www.linkedin.com/in/olisaemeka-ofodile-812b75407/)
