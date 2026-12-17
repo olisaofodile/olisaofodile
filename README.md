@@ -56,6 +56,7 @@ I'm currently developing my skills in web development and programming, with a lo
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=olisaofodile&layout=compact&theme=tokyonight)
 
+![GitHub Streak](https://streak-stats.demolab.com?user=olisaofodile&theme=tokyonight)
 
 ## 🤝 Connect With Me
 
